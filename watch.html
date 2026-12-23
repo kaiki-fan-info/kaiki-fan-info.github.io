@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>木村魁希 すぐ見られる作品（ファン非公式）</title>
+<meta name="description" content="木村魁希くんの出演作のうち、配信ですぐ見られるドラマ・映画・番組をまとめたファン非公式のページです。">
+<!-- Xでリンクを貼った時のカード表示（OGP） -->
+<meta property="og:title" content="木村魁希 すぐ見られる作品（ファン非公式）">
+<meta property="og:description" content="配信で見られる出演ドラマ・映画・番組をリンク付きでまとめています">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kaiki-fan-info.github.io/watch.html">
+<meta property="og:image" content="https://kaiki-fan-info.github.io/ogp-watch.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  /* 色は index.html と同じ */
+  :root {
+    --bg: #fbfbf9; --card: #ffffff; --ink: #1f2a33; --sub-ink: #3b4650; --muted: #646d74;
+    --line: #e6e8ea; --accent: #4a7a99; --accent-soft: #eef3f6; --on-accent: #ffffff;
+    --hero-bg: #1f2a33; --hero-ink: #f4f6f7; --hero-muted: #a9b4bc;
+    --latin: "Cormorant Garamond", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12171c; --card: #1a2128; --ink: #e4e8eb; --sub-ink: #c3cad0; --muted: #8a949c;
+      --line: #2a333b; --accent: #82abc6; --accent-soft: #1f2d38; --on-accent: #10161b;
+      --hero-bg: #22303c; --hero-ink: #f4f6f7; --hero-muted: #9fb0bd;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+    line-height: 1.7; -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 72px; }
+
+  header { text-align: center; padding: 56px 0 32px; }
+  .en { font-family: var(--latin); font-size: 13px; letter-spacing: .4em; color: var(--accent); font-weight: 600; }
+  header h1 { margin: 8px 0 0; font-size: clamp(24px, 5vw, 32px); font-weight: 500; letter-spacing: .12em; }
+  header .sub { font-size: 13px; color: var(--muted); letter-spacing: .1em; margin-top: 2px; }
+  header .note { font-size: 12px; color: var(--muted); margin-top: 18px; }
+  header .note span { display: inline-block; border: 1px solid var(--line); border-radius: 99px; padding: 1px 12px; margin: 0 2px 4px; background: var(--card); }
+
+  /* ページ切り替え（index.html と同じ） */
+  .page-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .page-nav a {
+    display: flex; align-items: center; gap: 10px; min-height: 68px; padding: 10px 14px; border-radius: 12px;
+    text-decoration: none; background: var(--card); border: 2px solid var(--accent);
+  }
+  .page-nav a:hover { background: var(--accent-soft); }
+  .page-nav a[aria-current] { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-ink); }
+  .page-nav svg { width: 22px; height: 22px; flex: none; color: var(--accent); }
+  .page-nav a[aria-current] svg { color: var(--hero-ink); }
+  .page-nav b { display: block; font-size: 15px; line-height: 1.4; }
+  .page-nav small { display: block; font-size: 11px; line-height: 1.5; color: var(--muted); }
+  .page-nav a[aria-current] small { color: var(--hero-muted); }
+  .page-nav .go { margin-left: auto; font-size: 20px; color: var(--accent); }
+
+  section { margin-top: 44px; }
+  .sec-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px; margin-bottom: 14px; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+  .sec-head .en { font-size: 15px; letter-spacing: .2em; }
+  .sec-head h2 { margin: 0; font-size: 14px; font-weight: 500; color: var(--muted); }
+
+  .item {
+    display: grid; grid-template-columns: 64px 1fr; gap: 16px; background: var(--card);
+    border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; margin-bottom: 10px;
+  }
+  .year { font-family: var(--latin); font-size: 24px; font-weight: 600; line-height: 1.2; color: var(--accent); text-align: center; }
+  .head { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
+  .genre { font-size: 11px; color: var(--muted); letter-spacing: .08em; }
+  .badge { font-size: 11px; font-weight: 700; padding: 0 8px; border-radius: 4px; line-height: 18px; border: 1px solid var(--accent); color: var(--accent); }
+  .badge.free { background: var(--accent); color: var(--on-accent); }
+  .title { font-weight: 700; font-size: 16px; margin: 4px 0 2px; line-height: 1.5; }
+  .role { font-size: 13px; color: var(--muted); }
+  .memo { font-size: 13px; margin-top: 6px; white-space: pre-line; color: var(--sub-ink); }
+  .pick { font-size: 12px; line-height: 1.6; margin-top: 8px; padding: 6px 12px; border-radius: 6px; background: var(--accent-soft); color: var(--ink); }
+  .pick b { margin-right: 10px; white-space: nowrap; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .actions a {
+    font-size: 13px; font-weight: 700; text-decoration: none; padding: 7px 16px; border-radius: 99px;
+    border: 1px solid var(--accent); color: var(--accent); background: var(--card);
+  }
+  .actions a:hover { background: var(--accent); color: var(--on-accent); }
+  .mv-row { display: flex; align-items: center; gap: 16px; min-height: 48px; padding: 8px 14px; text-decoration: none; border-bottom: 1px solid var(--line); }
+  .mv-row:hover { background: var(--accent-soft); }
+  .mv-row .my { font-family: var(--latin); font-size: 17px; font-weight: 600; color: var(--accent); }
+  .mv-row .mt { flex: 1; font-size: 14px; font-weight: 500; }
+  .guide { font-size: 13px; color: var(--sub-ink); margin: 0 0 14px; }
+  .caution { font-size: 12px; color: var(--muted); margin: 14px 0 0; }
+
+  .banner {
+    display: flex; align-items: center; gap: 12px; margin-top: 32px; padding: 16px 18px; border-radius: 12px;
+    text-decoration: none; background: var(--hero-bg); color: var(--hero-ink);
+  }
+  .banner b { display: block; font-size: 15px; line-height: 1.5; }
+  .banner small { display: block; font-size: 12px; color: var(--hero-muted); }
+  .banner .go { margin-left: auto; font-size: 22px; }
+
+  footer { margin-top: 56px; text-align: center; font-size: 12px; color: var(--muted); line-height: 1.9; }
+  footer .en { display: block; margin-bottom: 6px; }
+
+  @media (max-width: 520px) {
+    header { padding-top: 40px; }
+    .item { grid-template-columns: 50px 1fr; gap: 12px; padding: 14px; }
+    .year { font-size: 20px; }
+    .page-nav { gap: 8px; }
+    .page-nav a { padding: 10px 8px; gap: 6px; }
+    .page-nav b { font-size: min(3.4vw, 15px); white-space: nowrap; }
+    .page-nav small { font-size: 10px; }
+    .page-nav svg { width: 18px; height: 18px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="en">KAIKI KIMURA &nbsp;WATCH</div>
+    <h1>木村魁希</h1>
+    <div class="sub">すぐ見られる作品</div>
+    <div class="note"><span>ファン非公式まとめ</span><span id="checked"></span></div>
+  </header>
+
+  <nav class="page-nav" aria-label="ページ切り替え">
+    <a href="./">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+      <span><b>これからのお仕事</b><small>舞台・イベントなど</small></span><span class="go">›</span>
+    </a>
+    <a href="watch.html" aria-current="page">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>
+      <span><b>すぐ見られる作品</b><small>配信中のドラマ・映画</small></span>
+    </a>
+  </nav>
+
+  <section>
+    <div class="sec-head"><span class="en">WATCH</span><h2>配信で見られる出演作（新しい順）</h2></div>
+    <p class="guide">迷った方は、<b>★ おすすめ</b> の作品からどうぞ（サイト運営者の個人的なおすすめです）</p>
+    <div id="list"></div>
+  </section>
+
+  <section id="mv-section">
+    <div class="sec-head"><span class="en">MUSIC VIDEO</span><h2>出演MV（YouTube・無料）</h2></div>
+    <div id="mv"></div>
+    <p class="caution">配信状況や料金は予告なく変わることがあります。視聴前に各サービスでご確認ください。</p>
+  </section>
+
+  <a class="banner" href="./">
+    <span><b>これからのお仕事を見る</b><small>舞台・朗読劇・イベントなどの予定はこちら</small></span><span class="go">›</span>
+  </a>
+
+  <footer>
+    <span class="en">UNOFFICIAL</span>
+    当サイトはファンが個人で作成した非公式まとめです。<br>
+    最新・正確な情報は必ず各公式サイトでご確認ください。
+  </footer>
+</div>
+
+<script>
+/* ===== 設定 ===================================================== */
+// スプレッドシートの「配信」シートを「ウェブに公開（CSV）」したURL。空・読めないときは下の DATA_CSV を表示
+const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vRfb21Dx2CHz_4vPbTYLdBEH_Q6_22jnixq10OSXw7B2rkjJEaO8pn2jbVxb2GryGMlHQJAn7r61aw2/pub?gid=1656801833&single=true&output=csv";
+
+/* ===== データ（「配信」シートと同じ列） ==========================
+   時期   → 2026/8/10 の形。新しい順に自動で並ぶ
+   ジャンル「MV」→ 下のMUSIC VIDEO欄に1行で表示（リンク1を使う）
+   料金   → 「無料」は塗りのバッジ、それ以外は枠のバッジで表示
+   リンク → 1作品につき3つまで。名前がボタンの文字になる
+   確認日 → いちばん新しい日付を「○月○日時点」と表示
+   おすすめ → ひとこと理由を書くと「★ おすすめ」の印と一緒に表示。空欄なら印なし
+   非表示 → 何か書くとサイトに出ない（確認中・配信終了など）        */
+const DATA_CSV = `時期,ジャンル,タイトル,役名・出演,料金,メモ,リンク1名,リンク1,リンク2名,リンク2,リンク3名,リンク3,確認日,非表示,おすすめ
+2026/8/10,ドラマ,ドラマ『陽キャ集団にいる芹沢は、俺の前だと様子がおかしい』,竹内知明役,見放題,全11話,FODで見る,https://fod.fujitv.co.jp/title/91e1/,,,,,2026/12/23,,初BL作品。眼鏡・制服・クール・優等生です。とにかく9話を観てほしい！
+2025/6/8,ドラマ,『ナンバーワン戦隊ゴジュウジャー』,熊手真白／ゴジュウポーラー役,見放題,第16話から登場。スピンオフ『ポーラー・ビギニング』も配信,東映特撮ファンクラブで見る,https://pc.tokusatsu-fc.jp/works/210/contents,,,,,2026/12/23,,代表作！出番も役どころもめちゃくちゃ良いので、絶対に観てほしい
+2025/1/31,ショートドラマ,『#エモハルドラマ』,,無料,,車内で2人きりの回,https://www.youtube.com/watch?v=DKDBdwqvmt8,同窓会を抜けだす回,https://www.youtube.com/watch?v=TCrzRIJdx3A,TikTokでほかの回を見る,https://www.tiktok.com/@emo_haru,2026/12/23,,胸キュンショートドラマ！いろんな回があるけど、まずは恋愛系を観てほしい。めっちゃいい！
+2025/3/1,バラエティ,テレビ神奈川『猫のひたいほどワイド』,「猫の手も借り隊」メンバー（〜2025年3月）,無料,番組公式チャンネルにリポートが30本以上,YouTubeでリポート一覧を見る,https://www.youtube.com/@tvk3ch/search?query=%E6%9C%A8%E6%9D%91%E9%AD%81%E5%B8%8C,,,,,2026/12/23,,4年間リポーターでした。魁希くんがどんな人かわかります
+2023/10/27,映画,映画『ラスト17デー』,橘直樹役,見放題,,U-NEXTで見る,https://www.video.unext.jp/title/SID0096069,ABEMAで見る,https://abema.tv/video/title/482-78,,,2026/12/23,,
+2023/7/25,バラエティ,『真夜中の推し活〜S/TEAM BLOOD〜』,S/TEAM BLOOD「カイキ」として出演,見放題,7人組グループの成長を追うドキュメントバラエティ,Huluで見る,https://www.hulu.jp/activities-for-my-fave-in-the-dead-of-night-s-team-blood,,,,,2026/12/23,,
+2024/2/6,バラエティ,『スチブラハウス』,,,,,,,,,,,確認中,
+2022/3/30,ショートドラマ,『あしたのわたしへ』私の卒業 第3期,,無料,全7話,YouTubeで見る（第1話）,https://www.youtube.com/watch?v=6teXAsxVx-Y,,,,,2026/12/23,,
+2021/5/28,短編映画,『花咲く頃に、僕らは』,,無料,,YouTubeで見る,https://www.youtube.com/watch?v=ASbd4kYk0og,,,,,2026/12/23,,
+2019/12/16,恋愛番組,『今日、好きになりました。冬休み編』,,,無料かどうかはABEMAでご確認ください,ABEMAで見る（第1話）,https://abema.tv/video/episode/90-1334_s24_p1001,,,,,2026/12/23,,
+2022/7/1,ショートムービー,日本生命 家族と保険のストーリー『恋の始まりは全力スマッシュ』,,無料,,YouTubeで見る,https://www.youtube.com/watch?v=NrMUtpq5RF0,,,,,2026/12/23,,
+2024/8/6,MV,ヤユヨ『エス・オー・エス』,,無料,,YouTubeで見る,https://www.youtube.com/watch?v=s87U7oYd-Bc,,,,,2026/12/23,,
+2023/12/10,MV,S/TEAM BLOOD『Come Together』,,無料,,YouTubeで見る,https://www.youtube.com/watch?v=3_Y9lPVksSc,,,,,2026/12/23,,
+2023/7/27,MV,S/TEAM BLOOD『Steam Cowboy』,,無料,,YouTubeで見る,https://www.youtube.com/watch?v=xlo_5QNgTO4,,,,,2026/12/23,,
+2022/12/28,MV,優里『メリーゴーランド』,,無料,,YouTubeで見る,https://www.youtube.com/watch?v=eWeSqrRk-gs,,,,,2026/12/23,,
+2022/1/26,MV,高橋玄『くらし』,,無料,,YouTubeで見る,https://www.youtube.com/watch?v=YDec2h-3Eng,,,,,2026/12/23,,
+2021/10/8,MV,bokula.『ワンルームとふたり』,,無料,,YouTubeで見る,https://www.youtube.com/watch?v=P7LhTBfn738,,,,,2026/12/23,,
+2021/8/24,MV,moon drop『水色とセーラー服』,,無料,,YouTubeで見る,https://www.youtube.com/watch?v=G7mPfwCXKrU,,,,,2026/12/23,,
+2021/4/14,MV,bokula.『足りない二人』,,無料,,YouTubeで見る,https://www.youtube.com/watch?v=3v81teEHDSI,,,,,2026/12/23,確認中,`;
+
+/* ===== ここから下は基本さわらなくてOK ============================ */
+function parseCSV(text) {
+  const rows = []; let row = [], cell = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) {
+      if (c === '"' && text[i + 1] === '"') { cell += '"'; i++; }
+      else if (c === '"') q = false;
+      else cell += c;
+    } else if (c === '"') q = true;
+    else if (c === ",") { row.push(cell); cell = ""; }
+    else if (c === "\n" || c === "\r") {
+      if (c === "\r" && text[i + 1] === "\n") i++;
+      row.push(cell); rows.push(row); row = []; cell = "";
+    } else cell += c;
+  }
+  if (cell || row.length) { row.push(cell); rows.push(row); }
+  const [head, ...body] = rows;
+  return body.filter(r => r.some(v => v.trim()))
+    .map(r => Object.fromEntries(head.map((h, i) => [h.replace(/^\ufeff/, "").trim(), (r[i] || "").trim()])));
+}
+function toDate(s) {
+  const m = (s || "").match(/(\d{4})[\/\-年.](\d{1,2})(?:[\/\-月.](\d{1,2}))?/);
+  return m ? new Date(+m[1], m[2] - 1, +(m[3] || 1)) : null;
+}
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+function card(r) {
+  const d = toDate(r["時期"]);
+  const links = [1, 2, 3].filter(n => /^https?:\/\//.test(r["リンク" + n] || ""))
+    .map(n => `<a href="${esc(r["リンク" + n])}" target="_blank" rel="noopener">${esc(r[`リンク${n}名`] || "見る")} ↗</a>`).join("");
+  const fee = r["料金"];
+  return `<article class="item">
+    <div class="year">${d ? d.getFullYear() : ""}</div>
+    <div>
+      <div class="head"><span class="genre">${esc(r["ジャンル"] || "")}</span>${fee ? `<span class="badge${fee === "無料" ? " free" : ""}">${esc(fee)}</span>` : ""}</div>
+      <div class="title">${esc(r["タイトル"])}</div>
+      ${r["役名・出演"] ? `<div class="role">${esc(r["役名・出演"])}</div>` : ""}
+      ${r["メモ"] ? `<div class="memo">${esc(r["メモ"])}</div>` : ""}
+      ${r["おすすめ"] ? `<div class="pick"><b>★ おすすめ</b>${esc(r["おすすめ"])}</div>` : ""}
+      ${links ? `<div class="actions">${links}</div>` : ""}
+    </div>
+  </article>`;
+}
+
+function mvRow(r) {
+  const d = toDate(r["時期"]);
+  return `<a class="mv-row" href="${esc(r["リンク1"])}" target="_blank" rel="noopener"><span class="my">${d ? d.getFullYear() : ""}</span><span class="mt">${esc(r["タイトル"])}</span><span>↗</span></a>`;
+}
+
+async function load() {
+  let csv = DATA_CSV;
+  if (SHEET_CSV_URL) {
+    try {
+      const res = await fetch(SHEET_CSV_URL + (SHEET_CSV_URL.includes("?") ? "&" : "?") + "t=" + Date.now());
+      const text = await res.text();
+      if (!res.ok || !text.includes("リンク1")) throw new Error("HTTP " + res.status);
+      csv = text;
+    } catch (e) { console.error("スプレッドシートの読み込みに失敗", e); }
+  }
+  const list = parseCSV(csv).filter(r => r["タイトル"] && !r["非表示"])
+    .sort((a, b) => (toDate(b["時期"]) || 0) - (toDate(a["時期"]) || 0));
+  const mv = list.filter(r => r["ジャンル"] === "MV" && /^https?:\/\//.test(r["リンク1"] || ""));
+  document.getElementById("list").innerHTML = list.filter(r => r["ジャンル"] !== "MV").map(card).join("");
+  document.getElementById("mv").innerHTML = mv.map(mvRow).join("");
+  const c = list.map(r => toDate(r["確認日"])).filter(Boolean).sort((a, b) => b - a)[0];
+  const el = document.getElementById("checked");
+  if (c) el.textContent = `${c.getFullYear()}年${c.getMonth() + 1}月${c.getDate()}日時点の情報`; else el.remove();
+}
+load();
+</script>
+</body>
+</html>
